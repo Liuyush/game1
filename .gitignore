@@ -13,6 +13,9 @@ desktop.ini
 logs/
 *.log
 
+# Local runtime state
+.local/
+
 # Environment and secrets
 .env
 .env.*
