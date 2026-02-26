@@ -1,0 +1,37 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependency and build outputs
+node_modules/
+dist/
+build/
+out/
+tmp/
+temp/
+cache/
+
+# Common game engine transient files (safe defaults)
+Library/
+Temp/
+Obj/
+Builds/
+UserSettings/
+.import/
+.mono/
